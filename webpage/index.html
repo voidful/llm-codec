@@ -698,6 +698,8 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="samples.css">
+    <script defer src="samples.js"></script>
 </head>
 
 <body id="top">
@@ -859,16 +861,17 @@
                 </p>
             </div>
 
-            <div class="tab-nav" role="tablist">
+            <div class="tab-nav" role="tablist" aria-label="Sample category">
                 <button class="tab-btn active" data-tab="speech" role="tab">Speech<span class="count">5</span></button>
                 <button class="tab-btn" data-tab="music" role="tab">Music<span class="count">5</span></button>
                 <button class="tab-btn" data-tab="audio" role="tab">Audio<span class="count">5</span></button>
             </div>
 
             <div class="tab-panel active" id="panel-speech">
-                <div class="sample-group">
+                <p class="listen-hint" hidden>Choose a recording to play it. Switch models to keep listening from the same point.</p>
+                <div class="sample-group" id="s1">
                     <div class="sample-group-title">Sample 1 &mdash; ravdess</div>
-                    <div class="sample-group-meta">Codec-SUPERB-tiny Speech &middot; ID: s1 &middot; Duration: 4.0s</div>
+                    <div class="sample-group-meta"><a class="sample-link" href="#s1" aria-label="Link to speech example s1">#s1</a> &middot; 4.0 s &middot; 16 kHz &middot; mono &middot; <a href="https://huggingface.co/datasets/voidful/codec-superb-tiny/blob/6e4a8189ad42bf2f4008f3b281fa0a0d76bb527f/data/Speech-00000-of-00001.parquet" class="sample-link" aria-label="Source parquet file, Speech row 0">Speech[0]</a></div>
                     <div class="audio-grid">
                         <div class="audio-card">
                             <div class="model-name">Ground Truth</div>
@@ -896,9 +899,9 @@
                         </div>
                     </div>
                 </div>
-                <div class="sample-group">
+                <div class="sample-group" id="s2">
                     <div class="sample-group-title">Sample 2 &mdash; voxceleb1</div>
-                    <div class="sample-group-meta">Codec-SUPERB-tiny Speech &middot; ID: s2 &middot; Duration: 4.0s</div>
+                    <div class="sample-group-meta"><a class="sample-link" href="#s2" aria-label="Link to speech example s2">#s2</a> &middot; 4.0 s &middot; 16 kHz &middot; mono &middot; <a href="https://huggingface.co/datasets/voidful/codec-superb-tiny/blob/6e4a8189ad42bf2f4008f3b281fa0a0d76bb527f/data/Speech-00000-of-00001.parquet" class="sample-link" aria-label="Source parquet file, Speech row 1">Speech[1]</a></div>
                     <div class="audio-grid">
                         <div class="audio-card">
                             <div class="model-name">Ground Truth</div>
@@ -926,9 +929,9 @@
                         </div>
                     </div>
                 </div>
-                <div class="sample-group">
+                <div class="sample-group" id="s3">
                     <div class="sample-group-title">Sample 3 &mdash; voxceleb1</div>
-                    <div class="sample-group-meta">Codec-SUPERB-tiny Speech &middot; ID: s3 &middot; Duration: 4.0s</div>
+                    <div class="sample-group-meta"><a class="sample-link" href="#s3" aria-label="Link to speech example s3">#s3</a> &middot; 4.0 s &middot; 16 kHz &middot; mono &middot; <a href="https://huggingface.co/datasets/voidful/codec-superb-tiny/blob/6e4a8189ad42bf2f4008f3b281fa0a0d76bb527f/data/Speech-00000-of-00001.parquet" class="sample-link" aria-label="Source parquet file, Speech row 2">Speech[2]</a></div>
                     <div class="audio-grid">
                         <div class="audio-card">
                             <div class="model-name">Ground Truth</div>
@@ -956,9 +959,9 @@
                         </div>
                     </div>
                 </div>
-                <div class="sample-group">
+                <div class="sample-group" id="s4">
                     <div class="sample-group-title">Sample 4 &mdash; crema_d</div>
-                    <div class="sample-group-meta">Codec-SUPERB-tiny Speech &middot; ID: s4 &middot; Duration: 4.0s</div>
+                    <div class="sample-group-meta"><a class="sample-link" href="#s4" aria-label="Link to speech example s4">#s4</a> &middot; 4.0 s &middot; 48 kHz &middot; mono &middot; <a href="https://huggingface.co/datasets/voidful/codec-superb-tiny/blob/6e4a8189ad42bf2f4008f3b281fa0a0d76bb527f/data/Speech-00000-of-00001.parquet" class="sample-link" aria-label="Source parquet file, Speech row 3">Speech[3]</a></div>
                     <div class="audio-grid">
                         <div class="audio-card">
                             <div class="model-name">Ground Truth</div>
@@ -986,9 +989,9 @@
                         </div>
                     </div>
                 </div>
-                <div class="sample-group">
+                <div class="sample-group" id="s5">
                     <div class="sample-group-title">Sample 5 &mdash; voxceleb1</div>
-                    <div class="sample-group-meta">Codec-SUPERB-tiny Speech &middot; ID: s5 &middot; Duration: 4.0s</div>
+                    <div class="sample-group-meta"><a class="sample-link" href="#s5" aria-label="Link to speech example s5">#s5</a> &middot; 4.0 s &middot; 16 kHz &middot; mono &middot; <a href="https://huggingface.co/datasets/voidful/codec-superb-tiny/blob/6e4a8189ad42bf2f4008f3b281fa0a0d76bb527f/data/Speech-00000-of-00001.parquet" class="sample-link" aria-label="Source parquet file, Speech row 4">Speech[4]</a></div>
                     <div class="audio-grid">
                         <div class="audio-card">
                             <div class="model-name">Ground Truth</div>
@@ -1468,32 +1471,7 @@
         </div>
     </footer>
 
-    <script>
-        document.querySelectorAll('.tab-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const tab = btn.dataset.tab;
-                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-                document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-                btn.classList.add('active');
-                document.getElementById('panel-' + tab).classList.add('active');
-            });
-        });
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.animation = 'fadeUp 0.6s ease both';
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.1 });
 
-        document.querySelectorAll('.sample-group, .method-card').forEach(el => {
-            el.style.opacity = '0';
-            observer.observe(el);
-        });
-    </script>
-
-    
 </body>
 
 </html>

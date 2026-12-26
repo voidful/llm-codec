@@ -136,15 +136,47 @@ The default script expects a base AUV checkpoint at:
 Use `--auv_ckpt` to point to a different checkpoint and `--cache_dir` to control
 the Hugging Face dataset cache.
 
+## Compare one speech example
+
+Open [speech example s1](https://voidful.github.io/llm-codec/#s1). Choose Ground Truth,
+then choose a codec to hear the same recording at the current position. Reset
+returns to the start. Individual players are available below the timeline.
+
+The table maps local IDs to zero-based rows in the
+[pinned Speech split](https://huggingface.co/datasets/voidful/codec-superb-tiny/blob/6e4a8189ad42bf2f4008f3b281fa0a0d76bb527f/data/Speech-00000-of-00001.parquet).
+The published WAVs match the source after applying the exporter's four-second
+window. The first track has 56,590 samples and 7,410 trailing zeros. The other
+four were trimmed to four seconds.
+
+| Example | Row | Source | Mono WAV rate |
+| --- | ---: | --- | ---: |
+| s1 | 0 | ravdess | 16 kHz |
+| s2 | 1 | voxceleb1 | 16 kHz |
+| s3 | 2 | voxceleb1 | 16 kHz |
+| s4 | 3 | crema_d | 48 kHz |
+| s5 | 4 | voxceleb1 | 16 kHz |
+
+[metadata.json](webpage/audio/metadata.json) lists the paths and SHA-256 checksums
+of these 30 WAV files. The sample rates describe the files on the page.
+The original export did not record exact checkpoint revisions. The source match
+and checksums identify the clips, without establishing model version or quality.
+
+```sh
+python scripts/check_speech_examples.py
+python scripts/check_speech_examples.py --sample s1
+# Optional source check with numpy, pyarrow and soundfile installed
+python scripts/check_speech_examples.py --parquet /path/to/Speech-00000-of-00001.parquet
+```
+
 ## Webpage Audio Examples
 
-The project page reads comparison clips from `webpage/audio/`. Use the latest
+The project page reads comparison clips from `webpage/audio/`. Use a separate output directory to preserve the published files and their checksums. Use the latest
 Codec-SUPERB `SoundCodec` interface to synthesize Codec-SUPERB-tiny examples:
 
 ```bash
 git clone --depth 1 https://github.com/voidful/Codec-SUPERB.git /tmp/Codec-SUPERB
 CODEC_SUPERB_ROOT=/tmp/Codec-SUPERB \
-python scripts/synthesize_webpage_audio.py
+python scripts/synthesize_webpage_audio.py --out-dir ./local-comparison
 ```
 
 The default command samples the `Speech`, `Music`, and `Audio` splits from

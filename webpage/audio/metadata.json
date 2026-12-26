@@ -11,6 +11,20 @@
         "bigcodec": "webpage/audio/speech/s1_bigcodec.wav",
         "unicodec": "webpage/audio/speech/s1_unicodec.wav",
         "wavtok": "webpage/audio/speech/s1_wavtok.wav"
+      },
+      "reference": {
+        "file": "https://huggingface.co/datasets/voidful/codec-superb-tiny/blob/6e4a8189ad42bf2f4008f3b281fa0a0d76bb527f/data/Speech-00000-of-00001.parquet",
+        "row": 0,
+        "rate_hz": 16000,
+        "frames": 64000
+      },
+      "sha256": {
+        "gt": "79f5bbe140256ec279f91132a3920ef4d4a9353ce6db709238e0777c8a959990",
+        "llmcodec": "91e18f004491c45e08d7113c7cb80fdfb8568a3d24ccfc3f73ea795e1fc31b81",
+        "auv": "5bc49f4f4a712cb7ffd514f673fcd045c6a43003fa13a875fa488e12434391fa",
+        "bigcodec": "ca76c04c212c82b945c71bacffb184be6066217896c198178cde286c97aae4c8",
+        "unicodec": "65353159d56506d4ad964bc5640d7aea0ccd608b48266c9de50d3287fcb6113f",
+        "wavtok": "52e482799e424aa82b7eb8ef8c28e8e914d3f0754b7413b80e929ac70fef7772"
       }
     },
     {
@@ -24,6 +38,20 @@
         "bigcodec": "webpage/audio/speech/s2_bigcodec.wav",
         "unicodec": "webpage/audio/speech/s2_unicodec.wav",
         "wavtok": "webpage/audio/speech/s2_wavtok.wav"
+      },
+      "reference": {
+        "file": "https://huggingface.co/datasets/voidful/codec-superb-tiny/blob/6e4a8189ad42bf2f4008f3b281fa0a0d76bb527f/data/Speech-00000-of-00001.parquet",
+        "row": 1,
+        "rate_hz": 16000,
+        "frames": 64000
+      },
+      "sha256": {
+        "gt": "dafe178e9c5a279f78cdcd8f07f35012736d716e575fba42a6904158f3aef670",
+        "llmcodec": "e6ad408524315f7aefd91363ef2bdacb69d0e9e7223740f03402425da6d68e2c",
+        "auv": "f6e54de52d99b6ed0c19d48fcac7928516815bdbf7a646ddc0e6412ab3e81676",
+        "bigcodec": "cabf4fc50966c825caf6499abb5600bec0921be53b7b0a793b89ca5c8d60bd88",
+        "unicodec": "1abce3a06cfe7d81a130e0e00909e2639ac589a1d6e19904010b9744f16da8c8",
+        "wavtok": "9e41f7a1b9d2095a13c6fbb1666154fdd9d5c26acbc9b8be7f73f7b0519a22ea"
       }
     },
     {
@@ -37,6 +65,20 @@
         "bigcodec": "webpage/audio/speech/s3_bigcodec.wav",
         "unicodec": "webpage/audio/speech/s3_unicodec.wav",
         "wavtok": "webpage/audio/speech/s3_wavtok.wav"
+      },
+      "reference": {
+        "file": "https://huggingface.co/datasets/voidful/codec-superb-tiny/blob/6e4a8189ad42bf2f4008f3b281fa0a0d76bb527f/data/Speech-00000-of-00001.parquet",
+        "row": 2,
+        "rate_hz": 16000,
+        "frames": 64000
+      },
+      "sha256": {
+        "gt": "51c369b831a7b4793f263c3af827fdf8d391e109d2106aab563706ac22b6e135",
+        "llmcodec": "d8549e4b5012fd69f18d3b4b3e727ac76372faca1e4529518efa065e83e9363f",
+        "auv": "c30fd2c6b4d53effc834ffdb3b67a63b72f4e004e35e702d4e8907617542b31b",
+        "bigcodec": "d1b646c3d045d0b01c3618264deda3069c574eea4121d160407ca6a1ac2fa277",
+        "unicodec": "1a4d9097b50b0837259fe8bbeface2c923e25bef66d32ad387ccfc971218da9a",
+        "wavtok": "f9e5f7b52927e445a5bb97e5a4be80937a67e676e36d81e5e8eeae69e2db8463"
       }
     },
     {
@@ -50,6 +92,20 @@
         "bigcodec": "webpage/audio/speech/s4_bigcodec.wav",
         "unicodec": "webpage/audio/speech/s4_unicodec.wav",
         "wavtok": "webpage/audio/speech/s4_wavtok.wav"
+      },
+      "reference": {
+        "file": "https://huggingface.co/datasets/voidful/codec-superb-tiny/blob/6e4a8189ad42bf2f4008f3b281fa0a0d76bb527f/data/Speech-00000-of-00001.parquet",
+        "row": 3,
+        "rate_hz": 48000,
+        "frames": 192000
+      },
+      "sha256": {
+        "gt": "ad1180e6c6aaff96bd1492c221aa80b5e8aa2a15ffbee5d0c03a5fe3d2de6413",
+        "llmcodec": "e09c0e60a5bad23030e8629a42c4c767467c616db682569d43a1f4c2abe4b61b",
+        "auv": "1125fd1a07f0ecfc3a6b33c43b79d1a50bca60a63193675cd89fc4eb478e8068",
+        "bigcodec": "13ae09189cc08bc21b1c2023cea6e3f2106274ff556db12e67478029a3fea8d6",
+        "unicodec": "85f51cd4b9e19005f865d37ce8dd5862795eb4fdecac52a3a1f14ceede9588d5",
+        "wavtok": "15e65c5af87d098216ee9a9c354ff89da5cc770526bfb1536e3145f8c5295416"
       }
     },
     {
@@ -63,6 +119,20 @@
         "bigcodec": "webpage/audio/speech/s5_bigcodec.wav",
         "unicodec": "webpage/audio/speech/s5_unicodec.wav",
         "wavtok": "webpage/audio/speech/s5_wavtok.wav"
+      },
+      "reference": {
+        "file": "https://huggingface.co/datasets/voidful/codec-superb-tiny/blob/6e4a8189ad42bf2f4008f3b281fa0a0d76bb527f/data/Speech-00000-of-00001.parquet",
+        "row": 4,
+        "rate_hz": 16000,
+        "frames": 64000
+      },
+      "sha256": {
+        "gt": "82314a997b24d49cd6a1551de1c981f4a75cf1e2527cf41169a1ac9474783fcc",
+        "llmcodec": "af9b9a465c387d7feb3e5df0c9536d20681d946cf8307298d3644e068a47ae5e",
+        "auv": "200fb29750cd74cdb233d7275920bcbc1fe3dfb5d7ec9cb4a907d4feea17aea0",
+        "bigcodec": "129fe624f91cc19c13aec5f3687e874fdbae7822ef70b9f9a3e2ba48bc48d7db",
+        "unicodec": "cee07350f715a4683b8f4ff1c568b0827c3430cd0c5f4b789629ef3a802685bb",
+        "wavtok": "e5c872e6e6242eef0bfae4a20841b5cc5054dda7ebab24ff0283c97ff34f3a69"
       }
     }
   ],
