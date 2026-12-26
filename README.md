@@ -138,7 +138,7 @@ the Hugging Face dataset cache.
 
 ## Compare one speech example
 
-Open [speech example s1](https://voidful.github.io/llm-codec/#s1). Choose Ground Truth,
+Open [speech example s1](https://eric-lam.com/llm-codec/#s1). Choose Ground Truth,
 then choose a codec to hear the same recording at the current position. Reset
 returns to the start. Individual players are available below the timeline.
 
