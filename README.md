@@ -21,6 +21,8 @@ Links:
 - Hugging Face model: https://huggingface.co/voidful/llm-codec
 - Project page: https://voidful.github.io/llm-codec/
 
+[Codec module](llm_codec) · [Training entry point](train.py) · [Training script](run_codec_train.sh) · [Web demo files](webpage)
+
 ## Highlights
 
 - Future Token Prediction (FTP): Medusa-style heads predict multiple future
